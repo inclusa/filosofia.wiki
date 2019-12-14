@@ -1,0 +1,195 @@
+#+TITLE:	Filosofia en Viñetas
+#+AUTHOR:	Daniel Rovira
+#+DATE:		14/12/2019
+
+#+STARTUP:	indent, latexpreview, inlineimages
+#+LANGUAGE:	es
+#+DESCRIPTION: Actividades de filosoafia 1 Batx	 
+#+KEYWORDS:	
+#+PRIORITIES: 	1 2 3
+#+TAGS: 	[ Level : Status Context Energy]
+#+TAGS: 	{ Status : init(i) review(r) pending(p) reject(j) control(c) }
+#+TAGS: 	{ Context : home(h) work(w) }
+#+TAGS: 	{ Energy : hight(g) medium(m) low(l) }
+#+TODO: 	TODO(t) | PROCESS(p) | WAIT(w) | HABIT(h) | DONE(d) | CANCEL(c)
+#+PROPERTY: 	STYLE habit action cite
+#+PANDOC_OPTIONS: standalone:t latex-engine:xelatex
+#+BIBLIOGRAPHY: ./index.bib
+
+* Prepara una llista de filòsofos que hi aparèixen (pag. 8 i 9) i estudia sols els nom, sino la forma més aproximada possible: a) Ubicació cronològica i b) Ubicació espacial. (Pàg. 8-9)
+* Etapes de la filosofia de Patton i Cannon (Pàg. 8-9)
+** Antiguetat 700 aC - 500 aC. Grècia
+- Tales
+- Heráclito
+- Demócrito
+- Sócrates
+- Platón
+- Aristóteles
+** Edat Mitjana 500 - 1599
+- Tomás de Aquino
+** Edat Moderna 1600-1800
+- Thomas Hobbes
+- Rene Descartes
+- John Locke
+- Baruch Spinoza
+- Gotfried Wlheim Leibniz
+- Geroge Berkeley
+- Julien Offray de La Mettrie
+- David Hume
+- Immanuel Kant
+- William Paley
+- Jeremy Bentham
+- John Stuart Mill
+** Segle XIX
+- Charles Darwin
+- Frederich Wilhelm Nietze
+** Segle XX
+- Alan Turing
+- Davi Chalmers
+
+##Cap 1
+Aristóteles: s. IV , Antigua Grecia 
+John Stuart Mill: s.XIX (1806-1873), Reino Unido
+
+###Cap 2
+René Descartes: s.XVI-XVII (1596-1650), Francia
+John Loke: s.XVII-XVIII (1632-1704), Reino Unido
+George Berkley: s.XVII (1685-1753), Irlanda
+
+###Cap 3
+Platón: s.V-IV a.C (428-347), Antigua Grecia
+Gotteriet Wlhelm Leibniz: s.XVII-XVIII (1646-1716), Alemania
+Bruch Spinoza: s.XVII (1632-1677), Países Bajos
+Alan Turing: s.XX (1912-1954), Reino Unido
+David Chalmers: s.XX-XXI (1966), Austria
+###Cap 4
+Demócrito: s.V-IV a.C (460-370), Tracia (Atiga Grecia)
+David Hume: sXVIII (1711-1776), Reino Unido
+
+Antiguedad: s.VIII-s.VI a.C
+Edad Media: s.VI - s.XVII
+Edad Moderna: (s.XVI s.XVIII)
+s.XIX
+s.XX
+
+* Branques de la Filosofia segons Patton i Cannon (Pàg. 12)
+
+- *Lògica*: Estudi de les nofrmes de raonament i el pensament.
+- *Epistemologia*: Estudi de les opinions justificades i del coneixement.
+- *Metafísica*: Estudi de la naturalesa última de la realitat.
+- *Axiologia*: Estudi dels valors, com l'ètica i l'estètica.
+
+* Definició de Dogmatisme i Escepticisme (Pàg. 14)
+- *Dogmatisme*: No admetre que es discuteixen afirmacions. Negar-se a alterar les nostres conviccions.
+- *Escepticisme*: Posar en dubte les nostres conviccions i formar-ne de noves. Negar-se a creure en res.
+
+* Explica el mite de la caverna segons el còmic (Pàg 16)
+
+La vida és com una caverna fosca. La realitat ha de ser interpretada. Els hòmens no veiem la realitat, sinó les ombres que projecta sobre la paret la foguera que hi ha encesa en la caverna. Així, els hòmens han d'interpretar la realitat perquè no perceben la realitat en sí sinó les manifestacions de la mateixa com l'ombra dels objectes que projecta el foc sobre la paret.
+
+/Que siempre han estado viendo una sombra proyectada en la pared y que ellos creen que la sombra es la verdad pero en realidad es una ilusión./
+/Entonces cuando se les muestra algo nuevo ellos no la aceptan porque para ellos lo de las sombras es la verdad./
+
+* Què és un axioma (Pàg. 25)
+- Un *axioma* és un conjunt de definicions i suposicions que admetem com a certes.
+- A partir dels *axiomes* construïm l'argumentació a partir de premisses que sabem que són certes. Per què un *argument* arribe a una conclusió ha d'assentar-se en premisses verdaderes.
+* Què és un raonament deductiu i el raonament deductiu (Aristòtil, Mill, pàg. 18, 26-27 i 32)
+** Lògica
+*** Deductiva
+- Direcció: Del més general al particular.
+- Els *arguments deductius* presenten resultats basats de forma concloent en la veritat de les seues premisses.
+- Cal comprovar la veracitat de les premisses per convertir-los en axiomes.
+- Els *axiomes* seran correctes si les *premisses* són certes.
+- Una deducció pot ser vàlida quan una o més premisses siguen falses. (Pàg. 27)
+- La *lògica deductiva* busca noves veritats basades en altres que ja han estat demostrades.
+*** Inductiva
+- Direcció: Del més particular al general.
+- En els *arguments inductius* les premisses recolzen en distint grau els seus resultats.
+- El raonament inductiu consisteix en generalitzar pas a pas.
+- La *lògica inductiva* basa les veritats en l'experiència, però saben que poden ser falses.
+
+* Què és el funcionalisme (Decartes, Pàg. 37)
+- Les nostres /conviccions/, en la seua majoria estan basades en les nostres /circumstàncies/. Però no totes les conviccions poden ser encertades. Les conviccions es base en altres conviccions.
+- Les conviccions no són /eternes/, han de recolzar-se en una convicció /autojustificada/.
+- Al concepte de /convicció autojustificada/ l'anomenem *funcionalisme*.
+* Quina és l'evidència primera en la qual es basa el funcionalisme cartesià? (Pàg. 40-41)
+- /Pense, doncs existeix/.
+- He de dubtar, ja que en dubtar participe en l'acte del dubte.
+- Existisc perquè tinc l'acte del dubte de que existisc, la qual cosa té sentit perquè, algú, jo, dubta, la qual cosa confirma que existisc.
+* L'empirisme de John Locke:
+** a) Que representa la /tabula rasa/? (Pàg. 42-43)
+- *Tabula rasa*: Tots naixem sent tables buides i únicament arribem a conèixer el món pels sentits, per l'experiència. Això és l'*empirisme*, corrent que naix amb Aristòtil. Just el plantejament contrari de Plató, el qual dia que naixem sabent-ho tot, sols cal recordar allò que ja sabem. Aquest corren s'anomena *idealisme*. Corrent que naix amb Plató.
+** b) Diferència entre /qualitats primàries/ i /qualitats secundàries/? Pàg. 46-47.
+- Tenim un coneixement indirecte sobre els objectes externs per la percepció.
+- Les *qualitats primàries* no s'alteren.
+  - Longitut d'ona lumínica.
+  - Freqüència de canvi en la pressió de l'aire.
+  - Forma de les molècules a les quals estan exposades les papil·les gustatives.
+  - Forma de les molècules a les quals estan exposades els nervis olfactius
+  - Disposició de les molècules en formes superficials; energia cinètica dels àtoms (temperatura).
+- Les *qualitats secundàries* es poden experimentar de distinta forma.
+  - Color
+  - So
+  - Sabor
+  - Olor
+  - Tacte
+* Dos preguntes sobre l'idealisme de Berkeley 
+** a) Què és l'idealisme de Berkeley? (Pàg. 49 i següents)
+- *El ser és per què és percebut pels demés*.
+- Locke afirma que estem cegs davant el món exterior i les úniques experiències directes que tenim d'alguna cosa són les idees derivades de la nostra impressió sensorial. Però si això és cert, i ni tan sols podem observar directament com obtenim eixes impressions sensorials com jutgem l'exterior?
+- Tot és relatiu. Les idees primàries de Locke també depenen de la percepció.
+** b) Quina és la crítica que fa Berkeley a Locke?
+*** Pel que fa la interacció entre allò físic i les idees (Pàg. 52)
+- En teoria, segons Locke, el món exterior està fet de coses físiques.
+- Sols experimentes les idees, que són immaterials.
+- Berkeley diu que pot entendre que les coses físiques interaccionen entre sí, i que les coses immaterials també ho facen, però les dues entre elles no poden interactuar.
+*** Pel que fa a les qualitats primàries (Pàg. 53)
+- Les qualitats primàries com tamany, forma i movment són constants.
+- Però la forma, el tamany és relatiu segons ho deixem quiet o ho menegem.
+- Si eliminem les experiències sensorials subjectives no queda res. Tornem a la /tabula rasa/.
+*** Pel que fa finalment a la cadira: existeix o no i per què?
+- Si eliminem tots els observadors imaginaris inclosos tu matiex, els objectes materials no existeixen.
+* Dos preguntes sobre le dualisme:
+** a) Què és el dualisme? (Plató Pàg. 63-64 i Pàg. 76)
+- *Dualisme*: Hi ha una part física (cos) que pot morir, però hi ha una part immaterial (ànima) que és immortal.
+- A diferència del *dualisme*, el *fisicalisme* no accepta l'existència de la vida després de la mort, ja que el fisicalisme assegura que sols existeixen objectes físics, així que tot, inclosa la ment és material.
+** b) És dualista Descartes? (Pàg. 69)
+- Sí, fa una analogia entre la ment (pilot d'una nau) i el cos (la nau mateixa). El cos es mor per què la nau se'n va. El pilot, continua vivint encara que la nau no està.
+- Crítiques: La idea d'interacció entre ents materials i immaterials contraria tot el que sabem sobre les lleis físiques (Llei de la conservació de l'energia). No estaríem molt d'acord en que un ent immaterial (pensaments) produïren energia.
+* Com soluciona el dualisme Descartes?
+** a) Què és l'interaccionisme cartesià? (Pàg. 68)
+- La descripció que fa sobre el funcionament de la ment (immaterial) i el cos (material).
+- La ment envia senyals per controlar el moviment.
+** b) Per què l'interaccionisme cartesià no és acceptat? (Pàg. 69)
+- Per què la interacció entre ment (immaterial) i cos (material) contradiu la *Llei de la conservació de l'energia*.
+- Per a que la ment afectara al cos, l'ent immaterial haura de produir energia per a estimular les neurones.
+* Com soluciona Leibniz el dualisme? (Pàg. 72-73)
+- Mitjançant la sincronització, (analogia del rellotge).
+* Com soluciona Spinoza el dualisme? (Pàg. 75)
+- /Sentim i experimentem que som eterns/.
+- Rebutja el dualisme per complet.
+- És *monista*, creu que hi ha una única substància que no és ni mental ni física, sino que té propiedtats d'ambdós tipus.
+- Segons aquesta postura, els canvis d'un es reflecteixen necessàriament en els altres.
+* Què és l'epifenomenalisme? (Pàg. 75)
+- *Epifenomenalismo*, les úniques coses que succeeixen pertanyen al regne material.
+- La impressió de que controles la teua vida és pura il·lusió, encara que els dos estats pareguen connectats, la teua ment és un subproducte sense importància del món material.
+* Què és el fisicalisme? (Pàg. 76 i 79)
+- El *fisicalisme* és una variant del *monisme* la qual assegura el sols existeixen objectes físics, així, que tot, inclosa la ment és material.
+- A diferència del *dualisme*, el *fisicalisme* no accepta l'existència de la vida després de la mort, ja que el fisicalisme assegura que sols existeixen objectes físics, així que tot, inclosa la ment és material.
+* Qui era Demòcrit (què, quan i on) i què defensava?
+- Demòcrit era un filòsof atomista, del segle IV abans de Crist. Defensava que sols existeixen els àtoms i el buit.
+* Què és la teoria de la identitat segons Canno i Patton? (Pàg. 77 i 80)
+- La *teoria de la identitat* defensa que /tots els processos mentals són simples processos cerebrals/.
+- El problema és que cada cervell origina estats cerebrals únics a partir de les nostres experiències úniques.
+- No es pot tenir el mateix pensament dues vegades.
+* Què és el funcionalisme? (Pàg. 81)
+- Funcionalisme: L'estat de la ment entre la sensació (percepció) i la conducta ens dóna igual mentre el mecanisme funcione.
+- La ment seria una caixa negra que no ens interessaria comprendre mentre funcionara.
+* En què consisteix el test de Turing? (Pàg. 82-83)
+- Turing pretenia construir una màquina la qual la persona que interaccionara amb ella no puguera saber si estava interaccionant amb una persona o amb una màquina.
+* Qui és Julien Offray de la Mettrie (què, quan i on) i què defensava?
+- Metge i filòsof francés del segle XX.
+- Planteja la hipòtesi de que la ment és una màquina biològica.
+* Què defensa Chalmers? (Pàg. 86-88)
+- La neurociència per si sola no basta per a explicar la conciència, però desempenyarà un paper decisiu quan es plantege una teoria.
+- Si replicarem un ésser humà peça a peça obtindríem una persona idèntica però sense cosnciència. Aquest individu no tindria ment, no seria més que un zombi.
