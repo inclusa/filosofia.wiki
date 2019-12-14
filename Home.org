@@ -16,7 +16,7 @@
 #+PANDOC_OPTIONS: standalone:t latex-engine:xelatex
 #+BIBLIOGRAPHY: ./index.bib
 
-* Prepara una llista de filòsofos que hi aparèixen (pag. 8 i 9) i estudia sols els nom, sino la forma més aproximada possible: a) Ubicació cronològica i b) Ubicació espacial. (Pàg. 8-9)
+Prepara una llista de filòsofos que hi aparèixen (pag. 8 i 9) i estudia sols els nom, sino la forma més aproximada possible: a) Ubicació cronològica i b) Ubicació espacial. (Pàg. 8-9)
 * Etapes de la filosofia de Patton i Cannon (Pàg. 8-9)
 ** Antiguetat 700 aC - 500 aC. Grècia
 - Tales
